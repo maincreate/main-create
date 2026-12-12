@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f4f6f7">
   <meta name="description" content="Main{Create} brings GitHub, AI assistants, self-hosted build machines, and real devices into one permissioned maker workspace.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Main{Create} — From idea to real-world build">
-  <meta property="og:description" content="Connect source code, your AI agent, and the machines in your workshop. Build on your terms.">
-  <title>Main{Create} — From idea to real-world build</title>
+  <meta property="og:title" content="Main{Create} — From idea to running hardware">
+  <meta property="og:description" content="Build, deploy, observe and iterate on real hardware with your own AI, source code and machines.">
+  <title>Main{Create} — From idea to running hardware</title>
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/maincreate-icon.png?v=approved-icon-20261109">
   <link rel="stylesheet" href="/style.css?v=20261108-wordmark">
 </head>
@@ -28,49 +28,51 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> OPEN SOURCE · SELF-HOSTED · EARLY ALPHA</p>
-        <h1 id="hero-title">Ideas don't stop at <span class="highlight">code.</span></h1>
-        <p class="hero-lead">Main{Create} connects your AI, your source, and the machines in your workshop—so you can build software for real things, on hardware you already own.</p>
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> SELF-HOSTED · HARDWARE-AWARE · PRE-1.0</p>
+        <h1 id="hero-title">From idea to <span class="highlight">running hardware.</span></h1>
+        <p class="hero-lead">Connect your AI assistants, GitHub projects, build machines and physical devices. Build, deploy, observe and iterate using infrastructure you already own.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/docs/">Get started with a builder <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-primary" href="/docs/">Get started <span aria-hidden="true">↗</span></a>
           <a class="btn btn-outline" href="#workflow">See how it works <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hero-footnote"><span class="status-light" aria-hidden="true"></span> Linux ARM64 builder alpha · Bring your own controller · No hosted signup yet</p>
+        <p class="hero-footnote"><span class="status-light" aria-hidden="true"></span> 0.9 series · Linux ARM64 + x64 · Self-hosted · No hosted signup</p>
       </div>
       <div class="preview" aria-label="Illustration of the Main{Create} build workflow">
         <div class="preview-top"><span class="preview-title"><img class="preview-logo" src="/assets/maincreate-braces-layers.svg" width="26" height="26" alt="" aria-hidden="true"><span class="preview-context">/ WORKSPACE</span></span><span class="preview-label">CONCEPT VIEW</span></div>
         <div class="preview-body">
-          <div class="preview-heading"><div><span class="overline">YOUR WORKBENCH</span><h2>One connected workflow.</h2></div><span class="preview-state">Local-first</span></div>
+          <div class="preview-heading"><div><span class="overline">YOUR WORKBENCH</span><h2>Close the development loop.</h2></div><span class="preview-state">Local-first</span></div>
           <div class="workflow-cards">
             <div class="workflow-card"><span class="node-icon" aria-hidden="true">01</span><div><strong>Source</strong><small>GitHub repository</small></div><span class="node-symbol" aria-hidden="true">⌘</span></div>
             <div class="flow-connector" aria-hidden="true"><span></span></div>
-            <div class="workflow-card active"><span class="node-icon" aria-hidden="true">02</span><div><strong>Build machine</strong><small>Self-hosted ARM64</small></div><span class="node-symbol" aria-hidden="true">▣</span></div>
+            <div class="workflow-card active"><span class="node-icon" aria-hidden="true">02</span><div><strong>Build machine</strong><small>Linux ARM64 or x64</small></div><span class="node-symbol" aria-hidden="true">▣</span></div>
             <div class="flow-connector" aria-hidden="true"><span></span></div>
-            <div class="workflow-card"><span class="node-icon" aria-hidden="true">03</span><div><strong>Connected device</strong><small>Discovery + inventory</small></div><span class="node-symbol" aria-hidden="true">◈</span></div>
+            <div class="workflow-card"><span class="node-icon" aria-hidden="true">03</span><div><strong>Connected device</strong><small>Verified firmware deployment</small></div><span class="node-symbol" aria-hidden="true">◈</span></div>
           </div>
-          <div class="preview-bottom"><span><span class="preview-dot" aria-hidden="true"></span> Your controller. Your machines. Your approvals.</span><span class="preview-version">MAIN{CREATE} / ALPHA</span></div>
+          <div class="preview-bottom"><span><span class="preview-dot" aria-hidden="true"></span> Build → deploy → observe → iterate</span><span class="preview-version">MAIN{CREATE} / 0.9</span></div>
         </div>
         <p class="preview-caption">Illustrative workflow, not live device or build telemetry.</p>
       </div>
     </section>
     <section class="trust-strip" aria-label="Platform principles"><div class="wrap trust-inner"><span>YOUR SOURCE</span><span class="trust-sep" aria-hidden="true">+</span><span>YOUR AGENT</span><span class="trust-sep" aria-hidden="true">+</span><span>YOUR HARDWARE</span><span class="trust-sep" aria-hidden="true">=</span><strong>YOUR WORKSPACE</strong></div></section>
     <section class="section wrap" id="platform" aria-labelledby="platform-heading">
-      <div class="section-intro"><div><p class="eyebrow">THE PLATFORM</p><h2 id="platform-heading">A home for everything you create.</h2></div><p>Stop piecing together disconnected instructions, build hosts, and device notes. Main{Create} is designed to make the journey from repository to hardware visible and manageable.</p></div>
+      <div class="section-intro"><div><p class="eyebrow">THE PLATFORM</p><h2 id="platform-heading">Beyond writing code.</h2></div><p>Give your assistant a controlled path from source code to running hardware, and bring real-world feedback back into the development process.</p></div>
       <div class="capability-grid">
-        <article class="capability"><span class="cap-icon" aria-hidden="true">⌘</span><div class="cap-meta">01 / SOURCE</div><h3>GitHub, connected</h3><p>Organize projects around the code you already write, with organization-level integration and self-hosted GitHub Actions runners.</p><span class="feature-tag">In alpha</span></article>
-        <article class="capability"><span class="cap-icon" aria-hidden="true">⌁</span><div class="cap-meta">02 / AGENTS</div><h3>Build with your AI</h3><p>Connect compatible assistants through a scoped MCP interface, keeping execution and approvals in your own environment.</p><span class="feature-tag">In development</span></article>
-        <article class="capability"><span class="cap-icon" aria-hidden="true">▣</span><div class="cap-meta">03 / BUILDERS</div><h3>Use the machines you own</h3><p>Enroll a Raspberry Pi or compatible build host. See machine status and provision supported runners without a dedicated cloud build fleet.</p><span class="feature-tag">ARM64 alpha</span></article>
-        <article class="capability"><span class="cap-icon" aria-hidden="true">◈</span><div class="cap-meta">04 / DEVICES</div><h3>Bring hardware into view</h3><p>Discover USB-attached devices, associate them with builders, and build toward verified firmware flashing and device logs.</p><span class="feature-tag feature-tag-muted">Flashing planned</span></article>
+        <article class="capability"><span class="cap-icon" aria-hidden="true">⌘</span><div class="cap-meta">01 / SOURCE</div><h3>GitHub, connected</h3><p>Keep GitHub as your source of truth. Connect repositories, run GitHub Actions on your own machines, and trace builds to their source revisions.</p><span class="feature-tag">Available · pre-1.0</span></article>
+        <article class="capability"><span class="cap-icon" aria-hidden="true">⌁</span><div class="cap-meta">02 / AGENTS</div><h3>Build with your AI</h3><p>Connect compatible assistants through authenticated MCP. Discover supported capabilities, plan jobs, inspect logs and retrieve artifacts without unrestricted shell access.</p><span class="feature-tag">Authenticated MCP</span></article>
+        <article class="capability"><span class="cap-icon" aria-hidden="true">▣</span><div class="cap-meta">03 / BUILDERS</div><h3>Use the machines you own</h3><p>Enroll Raspberry Pi, Linux mini PCs or VMs. Manage self-hosted runners and versioned toolkits, and route builds to eligible machines by toolkit version.</p><span class="feature-tag">ARM64 + x64</span></article>
+        <article class="capability"><span class="cap-icon" aria-hidden="true">◈</span><div class="cap-meta">04 / DEVICES</div><h3>Deploy to real devices</h3><p>Discover attached devices and deploy verified successful firmware builds to compatible ESP32 targets, with target-specific validation.</p><span class="feature-tag">Supported ESP32 targets</span></article>
+      <article class="capability"><span class="cap-icon" aria-hidden="true">◎</span><div class="cap-meta">05 / FEEDBACK</div><h3>See what actually happened</h3><p>Inspect bounded serial logs, camera previews and recordings from supported hardware. Use real evidence to diagnose behavior and guide the next change.</p><span class="feature-tag">Supported cameras + serial</span></article>
+        <article class="capability"><span class="cap-icon" aria-hidden="true">◇</span><div class="cap-meta">06 / OPERATIONS</div><h3>Keep builders ready</h3><p>Monitor host health, toolkit readiness and jobs; manage supported upgrades, reboot and diagnostics from the workspace.</p><span class="feature-tag">Managed Linux hosts</span></article>
       </div>
     </section>
     <section class="workflow-band" id="workflow" aria-labelledby="workflow-heading">
       <div class="wrap workflow-layout">
-        <div class="workflow-copy"><p class="eyebrow">HOW IT WORKS</p><h2 id="workflow-heading">From first idea to first boot.</h2><p>Start with your preferred editor or AI assistant. Main{Create} is the self-hosted coordination layer between your code, builders, and physical devices.</p><a class="text-link" href="/docs/">Read the builder setup guide <span aria-hidden="true">↗</span></a></div>
+        <div class="workflow-copy"><p class="eyebrow">HOW IT WORKS</p><h2 id="workflow-heading">Build. Deploy. Observe. Repeat.</h2><p>Start with your preferred editor or AI assistant. Main{Create} is the self-hosted coordination layer between your code, builders, and physical devices.</p><a class="text-link" href="/docs/">Read the builder setup guide <span aria-hidden="true">↗</span></a></div>
         <ol class="process-list">
           <li><span class="process-number">01</span><div><h3>Connect your GitHub organization</h3><p>Keep projects and runner automation tied to the organization that owns the code.</p></div></li>
-          <li><span class="process-number">02</span><div><h3>Enroll a build machine</h3><p>Start with supported Linux ARM64 hardware and provision a self-hosted GitHub Actions runner.</p></div></li>
-          <li><span class="process-number">03</span><div><h3>Build and inspect</h3><p>Follow jobs, artifacts, connected hardware, and approval states in one workspace.</p></div></li>
-          <li><span class="process-number">04</span><div><h3>Verify and deploy safely</h3><p>Hardware-aware flashing, broader SDK installations, and end-to-end agent orchestration are being developed.</p></div></li>
+          <li><span class="process-number">02</span><div><h3>Enroll a build machine</h3><p>Enroll a supported Linux ARM64 or x64 host, provision its GitHub Actions runner and validate the toolkit your project needs.</p></div></li>
+          <li><span class="process-number">03</span><div><h3>Build from source</h3><p>Push changes from your editor or AI assistant. Route CI to a builder with the required toolkit and inspect the resulting artifacts.</p></div></li>
+          <li><span class="process-number">04</span><div><h3>Deploy and observe</h3><p>Deploy verified firmware to a compatible device, then inspect supported serial and camera feedback to guide your next iteration.</p></div></li>
         </ol>
       </div>
     </section>
@@ -78,11 +80,11 @@
       <div class="section-intro"><div><p class="eyebrow">BUILT FOR REAL WORKBENCHES</p><h2 id="principles-heading">More making. Less infrastructure.</h2></div><p>You don't need to replace your workflow or rent an entire server farm. Put your existing devices and computers to work, with a clear boundary between intent and execution.</p></div>
       <div class="principles-grid">
         <article><span aria-hidden="true" class="principle-index">01</span><h3>Local-first by design</h3><p>Your controller, builders, credentials, and device operations stay in infrastructure you operate.</p></article>
-        <article><span aria-hidden="true" class="principle-index">02</span><h3>Permissioned, not arbitrary</h3><p>AI access should be constrained to explicit capabilities, with approval before sensitive physical-device actions.</p></article>
+        <article><span aria-hidden="true" class="principle-index">02</span><h3>Permissioned, not arbitrary</h3><p>AI access is constrained to explicit capabilities, with operation-specific policy, target validation and operator controls.</p></article>
         <article><span aria-hidden="true" class="principle-index">03</span><h3>Traceable from source</h3><p>Know which revision produced a build, which host ran it, and what happened next.</p></article>
       </div>
     </section>
-    <section class="closing-section"><div class="wrap closing-inner"><div><p class="eyebrow">YOUR NEXT BUILD STARTS HERE</p><h2>Make it real with Main{Create}.</h2><p>The project is taking shape. Explore the alpha documentation, prepare a supported build machine, and follow development as we expand device and toolchain support.</p></div><div class="closing-actions"><a class="btn btn-primary" href="/docs/">Explore documentation <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://github.com/maincreate" target="_blank" rel="noopener noreferrer">Follow on GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="closing-section"><div class="wrap closing-inner"><div><p class="eyebrow">YOUR NEXT BUILD STARTS HERE</p><h2>Make it real with Main{Create}.</h2><p>Explore the 0.9 series documentation and prepare a supported build machine. Main{Create} is pre-1.0: device and toolkit coverage is limited to supported combinations; synthetic input is a pilot, not universal automated testing.</p></div><div class="closing-actions"><a class="btn btn-primary" href="/docs/">Explore documentation <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://github.com/maincreate" target="_blank" rel="noopener noreferrer">Follow on GitHub <span aria-hidden="true">↗</span></a></div></div></section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="/" aria-label="Main{Create} home"><span class="brand-name">Main<span class="brand-brace">{</span>Create<span class="brand-brace">}</span></span></a><p>© 2026 Main{Create} · Build something real.</p><nav aria-label="Footer"><a href="/docs/">Documentation</a><a href="https://github.com/maincreate" target="_blank" rel="noopener noreferrer">GitHub</a></nav></div></footer>
 </body>
