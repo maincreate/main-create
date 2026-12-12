@@ -1,10 +1,10 @@
 # Main{Create} public website
 
-Static public website for **maincreate.com**, including the product homepage and builder documentation. The private self-hosted application lives separately in [maincreate/main-platform](https://github.com/maincreate/main-platform).
+Static public website for **maincreate.com**, including the product homepage and builder documentation. The self-hosted controller source lives separately in [maincreate/main-platform](https://github.com/maincreate/main-platform).
 
 ## Design
 
-The public site shares the controller's **Cool Mist** color tokens: `#f4f6f7` background, `#fcfdfe` surfaces, `#20292d` text, `#53636b` muted text, `#d9e2e6` borders, and `#2d6279` accent. Marketing illustrations are explicitly marked as concept views; alpha and planned features are not represented as production-ready.
+The public site shares the controller's **Cool Mist** color tokens: `#f4f6f7` background, `#fcfdfe` surfaces, `#20292d` text, `#53636b` muted text, `#d9e2e6` borders, and `#2d6279` accent. Marketing illustrations are explicitly marked as concept views; pre-1.0 capabilities and pilots are not represented as production-ready. The homepage describes the current build, deploy, observe and iterate workflow; the guide covers managed Linux ARM64 and x64 builders.
 
 ## CI and deployment
 
